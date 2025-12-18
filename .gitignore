@@ -1,0 +1,10 @@
+﻿# Build outputs
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# OS/mac temp files
+.DS_Store
+Thumbs.db
