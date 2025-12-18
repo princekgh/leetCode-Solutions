@@ -1,6 +1,6 @@
 package tests;
 
-import problems.TournamentWinner;
+import problems.arrays.TournamentWinner;
 
 import java.util.ArrayList;
 import java.util.Arrays;

@@ -1,6 +1,6 @@
 package tests;
 
-import problems.TwoNumberSum;
+import problems.arrays.TwoNumberSum;
 import java.util.Arrays;
 
 public class TestTwoNumberSum {

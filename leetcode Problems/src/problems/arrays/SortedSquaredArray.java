@@ -1,4 +1,4 @@
-package problems;
+package problems.arrays;
 
 /**
  * Sorted Squares of a Sorted Array

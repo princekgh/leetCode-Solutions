@@ -1,6 +1,6 @@
 package tests;
 
-import problems.NonConstructibleChange;
+import problems.arrays.NonConstructibleChange;
 
 public class TestNonConstructibleChange {
     public static void main(String[] args) {

@@ -1,6 +1,6 @@
 package tests;
 
-import problems.SortedSquaredArray;
+import problems.arrays.SortedSquaredArray;
 
 import java.util.Arrays;
 

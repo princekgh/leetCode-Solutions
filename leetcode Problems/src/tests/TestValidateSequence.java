@@ -1,6 +1,6 @@
 package tests;
 
-import problems.ValidateSequence;
+import problems.arrays.ValidateSequence;
 
 import java.util.Arrays;
 import java.util.List;

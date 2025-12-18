@@ -1,6 +1,6 @@
 package tests;
 
-import problems.RomanToInteger;
+import problems.arrays.RomanToInteger;
 
 public class TestRomanToInteger {
     public static void main(String[] args) {
