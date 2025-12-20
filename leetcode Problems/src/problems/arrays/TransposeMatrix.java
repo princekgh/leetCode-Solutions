@@ -1,21 +1,31 @@
 package problems.arrays;
 
+/**
+ * Transpose Matrix
+ *
+ * Problem Statement:
+ * Given a 2D array of integers (a matrix), write a function that returns the
+ * transpose of the matrix. The transpose of a matrix is a new matrix whose
+ * columns are the rows of the original matrix and whose rows are the columns
+ * of the original matrix.
+ *
+ * LeetCode Link: https://leetcode.com/problems/transpose-matrix/
+ *
+ * Example:
+ * Input: matrix = [[1, 2, 3], [4, 5, 6]]
+ * Output: [[1, 4], [2, 5], [3, 6]]
+ *
+ * Logic Explanation:
+ * 1. Determine the number of rows and columns in the original matrix.
+ * 2. Create a new result matrix with dimensions swapped (columns x rows).
+ * 3. Iterate through each cell (i, j) of the original matrix:
+ *    - Assign the value at matrix[i][j] to the cell at result[j][i].
+ * 4. Return the result matrix.
+ *
+ * Time Complexity: O(n * m) - where n is the number of rows and m is the number of columns.
+ * Space Complexity: O(n * m) - for the new transposed matrix.
+ */
 public class TransposeMatrix {
-    /**
-     * LeetCode #867 — Transpose Matrix
-     *
-     * Given an m x n integer matrix, return the transpose of the matrix.
-     *
-     * Approach:
-     * - Allocate an output matrix of size n x m.
-     * - For every cell (i, j) in the input, write its value to (j, i) in the output.
-     *
-     * Complexity:
-     * - Time: O(m * n) — we touch every element once.
-     * - Space: O(m * n) for the output matrix (required by the problem statement).
-     *
-     * Link: https://leetcode.com/problems/transpose-matrix/
-     */
     public int[][] transposeMatrix(int[][] matrix) {
         int rows = matrix.length;
         int cols = matrix[0].length;

@@ -4,18 +4,33 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * Two Sum (returns the pair of values)
- * Ref: https://leetcode.com/problems/two-sum/
+ * Two Number Sum
  *
- * Approach (Hash Map for complements):
- * - Iterate the array once.
- * - For each number num, compute complement = target - num.
- * - If complement has been seen, we found a valid pair and return it.
- * - Otherwise, record num as seen.
+ * Problem Statement:
+ * Write a function that takes in a non-empty array of distinct integers and an
+ * integer representing a target sum. If any two numbers in the input array sum
+ * up to the target sum, the function should return them in an array, in any order.
+ * If no two numbers sum up to the target sum, the function should return an empty array.
  *
- * Complexity:
- * - Time: O(n)
- * - Space: O(n)
+ * LeetCode Link: https://leetcode.com/problems/two-sum/
+ * (Note: The LeetCode version "Two Sum" usually returns the indices of the numbers,
+ * whereas this version returns the values themselves.)
+ *
+ * Example:
+ * array = [3, 5, -4, 8, 11, 1, -1, 6]
+ * targetSum = 10
+ * Output: [-1, 11]
+ *
+ * Logic Explanation (Hash Map for complements):
+ * 1. Initialize a hash map to store numbers we have seen so far.
+ * 2. Iterate through each number in the array:
+ *    - Calculate the complement = targetSum - number.
+ *    - If the complement is already in the hash map, return [number, complement].
+ *    - Otherwise, add the current number to the hash map.
+ * 3. If the loop finishes without finding a pair, return an empty array.
+ *
+ * Time Complexity: O(n) - where n is the length of the input array.
+ * Space Complexity: O(n) - to store numbers in the hash map.
  */
 public class TwoNumberSum {
     /**

@@ -21,6 +21,7 @@ Quick start: compile and run tests (PowerShell on Windows)
    - `java -cp out tests.TestNonConstructibleChange`
    - `java -cp out tests.TestTournamentWinner`
    - `java -cp out tests.TestTransposeMatrix`
+   - `java -cp out tests.TestSmallestDifference`
 
 Included solutions and examples
 1) #1 — Two Sum (values version)
@@ -106,8 +107,33 @@ Included solutions and examples
      // out = {{1,4},{2,5},{3,6}}
      ```
 
+ 8) Smallest Difference (AlgoExpert / LeetCode LCCI 16.06)
+    - Class: `problems.arrays.SmallestDifference`
+    - Method: `smallestDifference(int[] arrayOne, int[] arrayTwo)`
+    - Complexity: Time O(n log n + m log m), Space O(1)
+    - LeetCode: https://leetcode.cn/problems/smallest-difference-lcci/
+    - Example:
+      ```java
+      int[] out = problems.arrays.SmallestDifference.smallestDifference(
+          new int[]{-1, 5, 10, 20, 28, 3},
+          new int[]{26, 134, 135, 15, 17}
+      ); // [28, 26]
+      ```
+
+9) #1200 — Minimum Absolute Difference
+   - Class: `problems.arrays.MinimumAbsDifference`
+   - Method: `minimumAbsDifference(int[] arr)`
+   - Complexity: Time O(n log n), Space O(n)
+   - LeetCode: https://leetcode.com/problems/minimum-absolute-difference/
+   - Example:
+     ```java
+     var solver = new problems.arrays.MinimumAbsDifference();
+     List<List<Integer>> out = solver.minimumAbsDifference(new int[]{4,2,1,3});
+     // out = [[1,2],[2,3],[3,4]]
+     ```
+
 Conventions
 - Keep solutions minimal and focused with clear comments for approach and complexity.
 - Prefer linear‑time and O(1) extra‑space solutions when feasible; call out trade‑offs if not.
 
-Last updated: 2025‑12‑18
+Last updated: 2025‑12‑20
