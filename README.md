@@ -22,6 +22,9 @@ Quick start: compile and run tests (PowerShell on Windows)
    - `java -cp out tests.TestTournamentWinner`
    - `java -cp out tests.TestTransposeMatrix`
    - `java -cp out tests.TestSmallestDifference`
+   - `java -cp out tests.TestLongestOnes`
+   - `java -cp out tests.TestLengthOfLongestSubstring`
+   - `java -cp out tests.TestLongestRepeatingCharacterReplacement`
 
 Included solutions and examples
 1) #1 — Two Sum (values version)
@@ -129,11 +132,44 @@ Included solutions and examples
      ```java
      var solver = new problems.arrays.MinimumAbsDifference();
      List<List<Integer>> out = solver.minimumAbsDifference(new int[]{4,2,1,3});
-     // out = [[1,2],[2,3],[3,4]]
-     ```
+    // out = [[1,2],[2,3],[3,4]]
+    ```
+
+10) #1004 — Max Consecutive Ones III
+    - Class: `problems.arrays.slidingWindow.LongestOnes`
+    - Method: `longestOnes(int[] nums, int k)`
+    - Complexity: Time O(n), Space O(1)
+    - LeetCode: https://leetcode.com/problems/max-consecutive-ones-iii/
+    - Example:
+      ```java
+      var solver = new problems.arrays.slidingWindow.LongestOnes();
+      int out = solver.longestOnes(new int[]{1,1,1,0,0,0,1,1,1,1,0}, 2); // 6
+      ```
+
+11) #3 — Longest Substring Without Repeating Characters
+    - Class: `problems.arrays.slidingWindow.LengthOfLongestSubstring`
+    - Method: `lengthOfLongestSubstring(String s)`
+    - Complexity: Time O(n), Space O(min(m, n))
+    - LeetCode: https://leetcode.com/problems/longest-substring-without-repeating-characters/
+    - Example:
+      ```java
+      var solver = new problems.arrays.slidingWindow.LengthOfLongestSubstring();
+      int out = solver.lengthOfLongestSubstring("abcabcbb"); // 3
+      ```
+
+12) #424 — Longest Repeating Character Replacement
+    - Class: `problems.arrays.slidingWindow.LongestRepeatingCharacterReplacement`
+    - Method: `characterReplacement(String s, int k)`
+    - Complexity: Time O(n), Space O(1)
+    - LeetCode: https://leetcode.com/problems/longest-repeating-character-replacement/
+    - Example:
+      ```java
+      var solver = new problems.arrays.slidingWindow.LongestRepeatingCharacterReplacement();
+      int out = solver.characterReplacement("ABAB", 2); // 4
+      ```
 
 Conventions
 - Keep solutions minimal and focused with clear comments for approach and complexity.
 - Prefer linear‑time and O(1) extra‑space solutions when feasible; call out trade‑offs if not.
 
-Last updated: 2025‑12‑20
+Last updated: 2025‑12‑23
